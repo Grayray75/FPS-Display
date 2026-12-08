@@ -1,5 +1,9 @@
 # Changelog
 
+## v5.3.0
+
+* Updated to Minecraft v26.4
+
 ## v5.2.0
 
 * Updated to Minecraft v26.3

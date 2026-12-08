@@ -35,9 +35,10 @@ You can download this mod from:
 
 | Minecraft version | Latest mod version | Support status            |
 | ----------------- | ------------------ | ------------------------- |
-| 26.3.x            | `5.2.0`            | :heavy_check_mark: Active |
-| 26.2.x            | `5.1.0`            | :heavy_check_mark: Active |
-| 26.1.x            | `5.0.1`            | :heavy_check_mark: Active |
+| 26.4.x            | `5.3.0`            | :heavy_check_mark: Active |
+| 26.3.x            | `5.2.0`            | :x: Obsolete              |
+| 26.2.x            | `5.1.0`            | :x: Obsolete              |
+| 26.1.x            | `5.0.1`            | :x: Obsolete              |
 | 1.21.11           | `4.5.1`            | :x: Obsolete              |
 | 1.21.9, 1.21.10   | `4.5.1`            | :x: Obsolete              |
 | 1.21.6 - 1.21.8   | `4.4.2`            | :x: Obsolete              |
@@ -50,5 +51,3 @@ You can download this mod from:
 | 1.14 - 1.20.2     | `3.1.0`            | :x: Obsolete              |
 | 1.12.2            |                    | :white_circle: soon™      |
 | 1.8.9             | `3.1.0`            | :warning: soon™           |
-
-Starting with v4.0 this mod will only be developed for the latest Minecraft version and maybe some older legacy versions I still care about.

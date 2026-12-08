@@ -27,8 +27,8 @@ public class FallbackOptionScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    public void extractRenderState(final GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
         graphics.centeredText(this.font, this.title, this.width / 2, 20, CommonColors.WHITE);
         graphics.centeredText(this.font, Component.translatable("text.fpsdisplay.options.fallback_message"), this.width / 2, this.height / 2, CommonColors.WHITE);
     }

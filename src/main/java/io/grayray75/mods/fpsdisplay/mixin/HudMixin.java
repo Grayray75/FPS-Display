@@ -23,7 +23,7 @@ public abstract class HudMixin {
     private boolean isHidden;
 
     @Inject(at = @At("TAIL"), method = "extractRenderState")
-    public void render(GuiGraphicsExtractor graphics, DeltaTracker deltaTracker, CallbackInfo ci) {
+    public void render(GuiGraphicsExtractor graphics, CallbackInfo ci) {
         Minecraft client = Minecraft.getInstance();
         ConfigData config = ConfigManager.getConfig();
 
